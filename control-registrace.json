@@ -1,0 +1,28 @@
+{
+  "projekt": "rodinny-kalendar-a-ritualy",
+  "nazev": {
+    "cs": "Rodinný kalendář a rituály",
+    "sk": "Rodinný kalendár a rituály"
+  },
+  "verze": "0.1.0",
+  "stav": "prepared",
+  "rozcestnik": {
+    "viditelnost": "hidden",
+    "stitky": {
+      "cs": "Připravujeme",
+      "sk": "Pripravujeme"
+    }
+  },
+  "synthesisId": {
+    "stav": "prepared",
+    "zapnuto": false
+  },
+  "prepinace": {
+    "verejnaRegistrace": false,
+    "synthesisIdPrihlaseni": false,
+    "synchronizace": false,
+    "sdileniMeziRodici": false,
+    "sdileniFotografii": false
+  },
+  "poznamka": "Lokální kostra 0.1.0. Nic není pushnuté, nasazené ani publikované. Přepínače fail-closed (off)."
+}

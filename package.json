@@ -1,0 +1,10 @@
+{
+  "name": "rodinny-kalendar-a-ritualy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rodinný kalendář a rituály, kostra 0.1.0",
+  "scripts": {
+    "test": "node --test testy/*.test.mjs"
+  }
+}
